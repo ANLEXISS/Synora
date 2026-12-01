@@ -21,6 +21,8 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: python -m pip install -r services/vision-worker/requirements.txt
+      - name: Create the service identity expected by bus security tests
+        run: id -u synora >/dev/null 2>&1 || sudo useradd --system --no-create-home synora
       - name: Test Go packages that do not require external model bundles
         run: go test $(go list ./... | grep -v '/cmd/synora-central-test$')
       - name: Test the Python vision worker
