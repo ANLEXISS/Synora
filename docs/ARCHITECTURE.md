@@ -179,4 +179,4 @@ No option is claimed optimal; the repository contains no comparative benchmark o
 - Discovery and vision bridge: [`internal/discovery/`](../internal/discovery)
 - Python vision: [`services/vision-worker/`](../services/vision-worker)
 - Web client/API: [`synora-web/`](../synora-web), [`cmd/synora-api/`](../cmd/synora-api)
-- Historical technical context (not current proof): [`SYNORA_V1_PROGRESS_AUDIT.md`](../SYNORA_V1_PROGRESS_AUDIT.md) and existing files under [`docs/`](.)
+- Historical technical context (not current proof): the immutable revisions listed in the [historical archive](archive/README.md)

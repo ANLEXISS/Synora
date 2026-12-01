@@ -132,8 +132,8 @@ Historical Markdown is useful context but is not current proof:
 | Historical claim | Source | Current disposition |
 | --- | --- | --- |
 | `go test ./...` green; Python 89 tests green; web build green; central 402/402 | [`docs/j1-data-erasure-v1.md`](j1-data-erasure-v1.md) | **Not reproduced.** Current Python suite has grown to 112 and passes; current Go/central suites fail; web build not run. |
-| Central harness 401/401 after a timing fix; Go/Python green | [`SYNORA_V1_PROGRESS_AUDIT.md`](../SYNORA_V1_PROGRESS_AUDIT.md) | **Historical only.** No matching current bundle artifacts are present in the checkout. |
-| Initial audit: central 394/401 and Le2i 48/48 with semantic qualification explicitly absent | [`SYNORA_V1_PROGRESS_AUDIT.md`](../SYNORA_V1_PROGRESS_AUDIT.md) | **Not reproduced.** External media/model paths were unavailable; historical report already disclaims semantic qualification. |
+| Central harness 401/401 after a timing fix; Go/Python green | [historical V1 audit at `fc094f7`](https://github.com/ANLEXISS/Synora/blob/fc094f7/SYNORA_V1_PROGRESS_AUDIT.md) | **Historical only.** No matching current bundle artifacts are present in the checkout. |
+| Initial audit: central 394/401 and Le2i 48/48 with semantic qualification explicitly absent | [historical V1 audit at `fc094f7`](https://github.com/ANLEXISS/Synora/blob/fc094f7/SYNORA_V1_PROGRESS_AUDIT.md) | **Not reproduced.** External media/model paths were unavailable; historical report already disclaims semantic qualification. |
 | 401-scenario harness composition | [`docs/rtmpose-rk3588-audit.md`](rtmpose-rk3588-audit.md) | **Superseded composition.** Current default report enumerates 539 cases. |
 
 No timestamped machine-readable historical artifact was found in the checkout that could requalify the current commit. The current executed results take precedence.
@@ -183,4 +183,4 @@ The repository contains meaningful controls: bearer/session authentication, bcry
 - Commands and orchestration: [`Makefile`](../Makefile)
 - Current test sources: [`cmd/synora-central-test/`](../cmd/synora-central-test), [`services/vision-worker/tests/`](../services/vision-worker/tests), and `*_test.go` files under `cmd/`, `internal/`, and `pkg/`
 - Architecture and deployment: [`deployments/systemd/`](../deployments/systemd), [`internal/runtimeconfig/runtimeconfig.go`](../internal/runtimeconfig/runtimeconfig.go)
-- Existing historical reports: [`SYNORA_V1_PROGRESS_AUDIT.md`](../SYNORA_V1_PROGRESS_AUDIT.md), [`docs/central-e2e-harness-v1.md`](central-e2e-harness-v1.md), and [`docs/j1-data-erasure-v1.md`](j1-data-erasure-v1.md)
+- Historical reports: the immutable revisions in the [archive index](archive/README.md), [`central-e2e-harness-v1.md`](central-e2e-harness-v1.md), and [`j1-data-erasure-v1.md`](j1-data-erasure-v1.md)

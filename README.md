@@ -14,7 +14,7 @@ Its architecture is designed to address a central engineering challenge: **build
 
 The project is developed as an independent software engineering initiative, with an emphasis on system architecture, explicit communication contracts, controlled information flows and reproducible validation.
 
-**[Architecture](docs/ARCHITECTURE.md) · [Getting Started](docs/GETTING_STARTED.md) · [Validation Report](docs/VALIDATION_REPORT.md)**
+**[Documentation](docs/README.md) · [Architecture](docs/ARCHITECTURE.md) · [Getting Started](docs/GETTING_STARTED.md) · [Validation Report](docs/VALIDATION_REPORT.md)**
 
 ---
 
@@ -218,9 +218,11 @@ These are research directions rather than claims of completed capabilities.
 
 | Document | Description |
 |---|---|
+| **[Documentation Index](docs/README.md)** | Canonical entry points, technical references, validation evidence and archive policy |
 | **[System Architecture](docs/ARCHITECTURE.md)** | Service boundaries, protocols, data flows and architectural decisions |
 | **[Getting Started](docs/GETTING_STARTED.md)** | Build requirements, development setup, testing and troubleshooting |
 | **[Validation Report](docs/VALIDATION_REPORT.md)** | Test results, component maturity, limitations and next validation steps |
+| **[Hardware Architecture](docs/HARDWARE.md)** | Hardware choices, prototype evidence and qualification limits |
 
 ---
 
