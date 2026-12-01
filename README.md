@@ -6,7 +6,7 @@
 
 **Status:** Active Development | **Architecture:** Local-first, Service-oriented | **Platform:** Linux
 
-> **License:** source-available for noncommercial use. Commercial or compensated use requires separate permission; third-party components keep their own licenses.
+> **License:** source-available for noncommercial use. Commercial use requires separate permission; third-party components keep their own licenses.
 
 SYNORA is a modular, local-first platform combining distributed software services, intelligent event processing, computer vision and device integration.
 
@@ -240,7 +240,7 @@ SYNORA is a practical exploration of this approach through distributed computing
 
 ## License
 
-Original Synora code is available under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use, compensated professional use, and use intended to provide a commercial advantage require a separate license from the copyright holder.
+Original Synora code is available under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use, including paid products or services built on the software, requires a separate license from the copyright holder.
 
 Third-party components remain governed by their own notices. In particular, the bundled MediaMTX material under `tools/mediamtx/` remains under its upstream MIT license.
 
